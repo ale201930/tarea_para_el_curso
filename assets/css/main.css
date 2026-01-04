@@ -1,0 +1,287 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    padding: 0px;
+    margin: 0px;
+    font-family: "Roboto", sans-serif;
+}
+:root{
+    --main-color:#3DB6B1;
+    --second-color:#1581BF;
+    --third-color:#456882;
+    --four-color:#FF3838;
+    --white:#DC0000;
+    --black:#222222;
+    --gray-dark:#050E3C;
+    --gray:#313647;
+}
+ul{
+    list-style: none;
+
+}
+a{
+    text-decoration: none;
+}
+.menu{
+    background-color: var(--main-color); /* color del fondo*/
+    color: var(--second-color); /* color de la letra*/
+    font-size: 14px; /*tama; o de la tipografia de la letra*/
+    font-family: Verdana, Geneva, Tahoma, sans-serif; /*tipo de letra*/
+    height: 80px;
+
+}
+.menu ul{
+    display: flex;
+    list-style: none;/* cambiar el estilo de la lista*/
+    justify-content: center;/* alinear el menu al centro*/
+}
+.menu ul li{
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 25px;
+}
+
+.menu ul li a{
+    color: var(--black);
+    display: block;
+}
+.menu ul li a:hover{
+    color: var(--gray);
+}
+
+/*Quines somos*/
+.quienes-somos{
+    display: grid; /*visulizar en forma de malla*/
+    grid-template-columns: auto auto; /*vividir en columnas tanto auto ponga o fr se dividira*/
+}
+.quienes-somos h2{
+    font-size: 48px;
+    font-weight: 800px;
+    color: var(--black);
+    font-family: "Roboto", sans-serif;
+}
+
+.img-quienes-somos {
+    width: 600px;
+    margin-left: 15px;
+    margin-top: 2%;
+}
+
+.pd-50{
+    padding: 0px 50px;
+}
+.contenedor{
+    max-width: 100%;
+    padding: 80px 30px;
+}
+.center{
+    text-align: center;
+
+}
+.contenedor h2{
+    font-size: 48px;
+    font-weight: bold;
+}
+.contenedor p{
+    font-size: 16px;
+    font-weight: 500;
+}
+/*servicios*/
+.servicios{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    
+}
+.servicios .col{
+    padding: 5%;
+    border: 1px solid  rgb(4, 13, 14);
+    border-radius: 5px;
+   
+    
+}
+.icon{
+    font-size: 90px;
+    color: #3DB6B1;
+
+}
+.icon :hover{
+    color: var(--third-color)
+}
+
+
+.servicios-d .img {
+    width: 100%;        
+    height: 250px;      
+    object-fit: cover;  
+    display: block;     
+    border-radius: 8px; 
+}
+
+
+.servicios-d .col p {
+    font-size: 16px;         
+    font-weight: 500;        
+    line-height: 1.6;        
+    text-align: justify;     
+    margin-bottom: 20px;     
+}
+
+
+/*footer*/
+footer{
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+footer .logo {
+    width: 400px;
+    margin-left: 25px;
+}
+footer h3{
+    color: var(--black);
+    font-size: 40px;
+    font-weight: 900;
+    font-family: "Roboto", sans-serif;
+}
+footer .social-icons {
+display: flex;
+}
+footer .social-icons li {
+    padding: 5px;
+    
+    
+}
+footer .social-icons li a{
+    font-size: 30px;
+    color: var(--black);
+}
+footer .social-icons li a:hover {
+    color: var(--main-color);
+}
+
+.lh-1-5{
+    line-height: 1.5em;
+   
+}
+.copyright{
+    background-color: #3DB6B1;
+    color: #222222;
+    font-size: 15px;
+    height: 60px;
+    padding-top: 15px;
+    font-family: "Roboto", sans-serif;
+}
+/*contacto seccion*/
+.title-page{
+    width: 100%;
+    background-color: white;
+    color: var(--black);
+    display: grid;
+    justify-items: center;
+    padding: 80px 0px;
+    
+}
+.title-page h1{
+font-size: 39px;
+}
+.title-page p{
+    font-size: 16px;
+}
+
+.contenedor-c{
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto auto;
+    background-color: #3DB6B1;
+    margin-bottom: 10px;
+    
+
+}
+.contenedor-c .col{
+    padding: 80px 50px;
+    margin-bottom: 10px;
+
+}
+.contenedor-c h2{
+    font-size: 36px;
+    
+}
+.contenedor-c ul li{
+    font-size: 16px;
+    line-height: 1.5em;
+    padding-bottom: 15px;
+}
+label{
+    width: 100%;
+    font-size: 16px;
+    color: var(--black);
+    
+}
+input[type="text"],[type="tel"],[type="email"],[type="date"] {
+    width: 100%;
+    border: 1px solid var(--black);
+    color: var(--black);
+    padding: 10px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+select{
+    width: 100%;
+    border: 1px solid var(--black);
+    color: var(--black);
+    padding: 10px;
+    border-radius: 15px;
+}
+input[type="submit"]{
+    background-color: white;
+    width: 100%;
+    color: var(--black);
+    border-radius: 25px;
+    padding: 15px;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+input[type="submit"]:hover{
+    background-color: var(--third-color);
+    color: white;
+}
+
+textarea{
+    width: 100%;
+    border: 1px solid var(--black);
+    color: var(--black);
+    padding: 10px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+.contenedor-i {
+    width: 100%;
+    display: flex;              
+    flex-wrap: wrap;            
+    align-items: center;        
+    margin-bottom: 50px;        
+}
+.contenedor-i .col {
+    flex: 1;                 
+    padding: 20px;            
+}
+
+.contenedor-i h2{
+    font-size: 39px;
+
+}
+.img-responsive{
+    font-size: 39px;
+
+}
+.padding-lt-50px{
+    padding: 80px 30px 0px 80px;
+}
+
